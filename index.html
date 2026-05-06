@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aniversariantes</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script type="module" src="firebaseConfig.js"></script>
+    <script type="module" src="crud.js"></script>
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎂 Lista de Aniversariantes</h1>
+
+      <section class="form-section">
+        <h2>Adicionar aniversariante</h2>
+
+        <form id="birthdayForm">
+          <input type="text" id="name" placeholder="Nome" required />
+
+          <input type="date" id="birthDate" required />
+
+          <button type="submit">Adicionar</button>
+        </form>
+      </section>
+
+      <section class="list-section">
+        <h2>📅 Próximos aniversariantes</h2>
+
+        <div id="highlight"></div>
+
+        <div id="birthdayList"></div>
+      </section>
+    </div>
+    <div id="aniversarioHoje"></div>
+  </body>
+</html>
